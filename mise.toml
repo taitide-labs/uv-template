@@ -2,11 +2,11 @@
 
 [tools]
 uv = "0.13"
-hk = "2.12"
+hk = "2.16.0"
 ruff = "latest"
 ty = "latest"
 osv-scanner = "latest"
-rumdl = "0.3.3"
+rumdl = "0.4.2"
 lychee = "0.24.2"
 typos = "1"
 gitleaks = "8"
